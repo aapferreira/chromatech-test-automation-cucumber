@@ -1,0 +1,20 @@
+package com.chromatech.stepDefinitions;
+
+import com.chromatech.utils.WebDriverUtils;
+
+import io.cucumber.java.Before;
+import io.cucumber.java.After;
+
+public class Hooks {
+    
+    @Before
+    public void setUp() {
+        WebDriverUtils.initBrowser();
+    }
+    
+    @After
+    public void tearDown() {
+        WebDriverUtils.tearDown();
+    }
+    
+}

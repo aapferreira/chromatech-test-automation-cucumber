@@ -1,0 +1,23 @@
+# Gherkin keywords overview
+    Given: used to specify a pre-condition
+    When: used to specify an action
+    And: used to continue a previous statement
+    Then: used to specify an expected result
+
+
+# Runners
+    A runners is a file where we set settings for our test case execution
+
+# Tags
+    Tags are usually specified directly on top of scenarios
+
+# CucumberOptions
+    plugin = "html:folder_name/report_name.html",
+    features: path to files
+    glue: classpath to java classes
+    tags:  specify which tests/scenarios you want to run based on tags
+    dryRun:
+}
+
+# Hooks
+    Hooks are going to be executed before and after each scenario
